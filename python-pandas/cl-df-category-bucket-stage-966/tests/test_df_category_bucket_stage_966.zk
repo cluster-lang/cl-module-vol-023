@@ -1,0 +1,10 @@
+// cl-df-category-bucket-stage-966: Test Suite
+import "../dfc_966.zk"
+
+fn test_run():
+    res := category_hash_966(123, 45)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-category-bucket-stage-966!")

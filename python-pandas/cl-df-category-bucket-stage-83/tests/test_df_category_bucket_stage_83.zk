@@ -1,0 +1,10 @@
+// cl-df-category-bucket-stage-83: Test Suite
+import "../dfc_83.zk"
+
+fn test_run():
+    res := category_hash_83(123, 45)
+    if res < 0: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-df-category-bucket-stage-83!")
